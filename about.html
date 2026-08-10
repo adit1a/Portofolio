@@ -3,44 +3,48 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="src/style.css">
+    <script src="https://cdn.tailwindcss.com"></script> <!-- Sesuaikan jika pakai CLI/src/style.css -->
     <title>ABOUT</title>
 </head>
-<body>
-    <header class="bg-gradient-to-r from-blue-500 to-pink-500 text-white p-4 border rounded-3xl m-2 shadow-lg">
-         <div class="container mx-auto flex items-center justify-between">
+<body class="bg-slate-100 p-2">
+
+    <!-- Header / Navbar -->
+    <header class="bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 text-white p-4 border-none rounded-3xl shadow-lg">
+        <div class="container mx-auto flex items-center justify-between px-4">
             <h1 class="text-2xl font-bold">My Portofolio</h1>
-          <nav class="flex items-center gap-6 text-xl font-semibold">
-            <ul class="flex gap-10">
-                <li><a href="index" class="hover:underline">Home</a></li>
-                <li><a href="#projects" class="hover:underline">projects</a></li>
-                <li><a href="#projects" class="hover:underline">Skill</a></li>
-                <li><a href="#contact" class="hover:underline">contact</a></li>
-            </ul>
-        </nav>
+            <nav>
+                <ul class="flex items-center gap-8 text-lg font-semibold">
+                    <li><a href="/index" class="hover:underline">Home</a></li>
+                    <li><a href="#projects" class="hover:underline">projects</a></li>
+                    <li><a href="#skill" class="hover:underline">Skills</a></li>
+                    <li><a href="#contact" class="hover:underline">contact</a></li>
+                </ul>
+            </nav>
         </div>
     </header>
-    <main class="flex items-center justify-center min-h-screen bg-gradient-to-r from-blue-500 to-purple-500 rounded-3xl m-2 shadow-lg p-8">
-        <div class=" flex-1 flex justify-center md:justify-start">
-            <img src="img/foto1.png" alt="" class="w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border-4 border-white shadow-2xl">
+
+    <!-- Main Content -->
+    <main class="flex flex-col md:flex-row items-center justify-center gap-12 bg-gradient-to-r from-blue-500 via-purple-500 to-purple-400 rounded-3xl shadow-lg p-8 md:p-16 mt-2 min-h-[85vh]">
+        
+        <!-- Foto Profil -->
+        <div class="flex justify-center flex-shrink-0">
+            <img src="img/foto1.png" alt="Profile Aditiya" class="w-64 h-64 md:w-80 md:h-80 rounded-full object-cover border-4 border-white shadow-2xl">
         </div>
-        <div class="flex itmes-center justify-end gap-10 flex-col">
-            <h2 class=" font-bold">Tentang Saya</h2>
-            <p class="text-white text-lg leading-relaxed">
+
+        <!-- Teks Informasi -->
+        <div class="flex flex-col gap-6 max-w-xl text-white">
+            <h2 class="text-xl font-bold text-black">Tentang Saya</h2>
+            <p class="text-lg leading-relaxed">
                 Saya adalah seorang web developer dan game developer yang bersemangat dan berdedikasi.
             </p>
-            <div class="pt-2">
-                <p class="flex flex-col gap-2">
-                    <span class="font-sans ">Nama    :aditiya</span>
-                    <span class="font-sans">email   :aditiya@example.com</span>
-                    <span class="font-sans">Alamat  :Jl. Contoh No. 123, Kota Contoh, Negara Contoh</span>
-                </p>
+            <div class="space-y-2 text-lg">
+                <p><span class="inline-block w-20">Nama</span>: aditiya</p>
+                <p><span class="inline-block w-20">email</span>: aditiya@example.com</p>
+                <p><span class="inline-block w-20">Alamat</span>: Jl. Contoh No. 123, Kota Contoh, Negara Contoh</p>
             </div>
         </div>
+
     </main>
-</body>
-</html>
-        </div>
-    </main>
+
 </body>
 </html>
